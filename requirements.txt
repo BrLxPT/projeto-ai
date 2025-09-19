@@ -1,0 +1,24 @@
+# Dependências principais
+ollama
+requests
+fastapi
+uvicorn
+python-dotenv
+asyncio
+
+# Para web scraping
+beautifulsoup4
+lxml
+
+# Para manipulação de dados
+pandas
+
+# Para logs
+loguru
+
+# Para interface CLI
+rich
+click
+
+# Para operações de sistema
+psutil

@@ -1,0 +1,13 @@
+projeto-ai-tasks/
+├── src/
+│   ├── main.py
+│   ├── mcp_server.py
+│   ├── ollama_client.py
+│   ├── task_executor.py
+│   └── tools/
+│       ├── file_operations.py
+│       ├── web_scraping.py
+│       └── system_commands.py
+├── config/
+│   └── settings.py
+└── requirements.txt
